@@ -1,12 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="title">
-<title id="title">Snet · Industrial IoT</title>
-<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#0A1527"/><stop offset="1" stop-color="#12364A"/></linearGradient><radialGradient id="halo"><stop stop-color="#256078" stop-opacity=".65"/><stop offset="1" stop-color="#12364A" stop-opacity="0"/></radialGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8ABFD5" stroke-opacity=".10"/></pattern><g id="wires"><path d="M28 78H144l34 34h112l28 28h45 M47 206h112l38-38h79l24 24h70 M90 44h110l22 22h73l30 30h62 M32 248h201l24-24h100" fill="none" stroke="#4ED3DB" stroke-opacity=".44" stroke-width="2"/><g fill="#8EF2DF"><circle cx="144" cy="78" r="3"/><circle cx="178" cy="112" r="4"/><circle cx="197" cy="168" r="4"/><circle cx="257" cy="224" r="3"/><circle cx="295" cy="66" r="3"/><circle cx="363" cy="140" r="3"/></g></g></defs>
-<rect x="1" y="1" width="1198" height="286" rx="22" fill="url(#bg)" stroke="#30516A" stroke-width="2"/>
-<rect x="2" y="2" width="1196" height="284" rx="21" fill="url(#grid)"/>
-<rect x="2" y="2" width="1196" height="284" rx="21" fill="url(#halo)"/>
-<use href="#wires"/><use href="#wires" transform="translate(1200 0) scale(-1 1)"/>
-<path d="M566 51h68" stroke="#75F0DB" stroke-width="3" stroke-linecap="round"/>
-<text x="600" y="160" text-anchor="middle" fill="#F4FAFF" font-family="Segoe UI,Arial,sans-serif" font-size="100" font-weight="700">Snet</text>
-<text x="600" y="215" text-anchor="middle" fill="#9AF0DC" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="6">INDUSTRIAL IoT</text>
-<path d="M454 251h292" stroke="#75F0DB" stroke-opacity=".34"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="cover-title cover-desc">
+<title id="cover-title">Snet | Industrial IoT</title><desc id="cover-desc">A graphite and brushed-gold graphic of industrial devices exchanging data through a shared network.</desc>
+<defs>
+<linearGradient id="surface" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#151a1d"/><stop offset="1" stop-color="#0c0f12"/></linearGradient>
+<linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#7f7455"/><stop offset=".55" stop-color="#e9d5a1"/><stop offset="1" stop-color="#aa976d"/></linearGradient>
+<radialGradient id="signal"><stop stop-color="#d9bd82" stop-opacity=".17"/><stop offset="1" stop-color="#d9bd82" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#c9b692" stroke-opacity=".12"/></pattern>
+<clipPath id="frame"><rect x="1" y="1" width="1198" height="438" rx="19"/></clipPath>
+</defs>
+<g clip-path="url(#frame)"><rect width="1200" height="440" fill="url(#surface)"/><rect x="573" y="78" width="627" height="290" fill="url(#grid)"/><ellipse cx="889" cy="225" rx="283" ry="188" fill="url(#signal)"/></g>
+<rect x="1" y="1" width="1198" height="438" rx="19" fill="none" stroke="#393625" stroke-width="2"/>
+<path d="M54 73H1146M54 368H1146M573 73V368" fill="none" stroke="#424137"/><path d="M54 73H148" stroke="#dac492" stroke-width="2"/>
+<g font-family="Consolas, Menlo, monospace" font-size="15" letter-spacing="2"><text x="54" y="49" fill="#dfc99a">SNET / OPEN SOURCE</text><text x="1146" y="49" text-anchor="end" fill="#a9aaa2">INDUSTRIAL SYSTEMS</text><text x="54" y="408" fill="#a9aaa2">.NET ECOSYSTEM</text><text x="1146" y="408" text-anchor="end" fill="#bbb5a3">FIELD / EDGE / APPLICATION</text></g>
+<text x="54" y="240" fill="#f4f1e7" font-family="Segoe UI, Arial, sans-serif" font-size="146" font-weight="700" letter-spacing="-7">Snet</text>
+<text x="61" y="297" fill="#e1cda1" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="500" letter-spacing="3">Industrial IoT</text>
+<g fill="none" stroke-width="1"><circle cx="883" cy="224" r="102" stroke="#605740"/><circle cx="883" cy="224" r="72" stroke="#8d7d53" stroke-dasharray="3 6"/><circle cx="883" cy="224" r="47" stroke="#9c885e"/><circle cx="883" cy="224" r="35" stroke="#524c36"/><path d="M615 224h498M883 93v260" stroke="#6b5f46" stroke-dasharray="2 6"/></g>
+<g fill="none" stroke="url(#line)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M645 145h59l51 49h96l32 30h67l71-81h93"/><path d="M645 303h67l50-56h87l34-23h68l65 54h98"/><path d="M645 224h238"/></g>
+<g fill="#171b1c" stroke="#ccba89" stroke-width="2"><circle cx="645" cy="145" r="5"/><circle cx="645" cy="224" r="5"/><circle cx="645" cy="303" r="5"/><circle cx="1114" cy="143" r="5"/><circle cx="1114" cy="278" r="5"/><circle cx="1016" cy="278" r="4"/><circle cx="755" cy="194" r="4"/></g>
+<circle cx="883" cy="224" r="15" fill="#d8ba80" opacity=".25"/><circle cx="883" cy="224" r="7" fill="#f4dfae"/>
 </svg>
