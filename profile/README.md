@@ -1,45 +1,37 @@
-<h1>Snet <sub>工业物联网开源生态</sub></h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&height=50&pause=500&width=275&lines=Hey%F0%9F%91%8B%2C+I'm+Shun" alt="Hey 👋, I'm Shun" />
+</p>
 
-[官网](https://www.snet.cn/)　·　[开发文档](https://docs.snet.cn/)　·　[B 站实操](https://www.bilibili.com/video/BV1gskrzxE85/)
+<p align="center">
+  <img width="120" height="120" src="https://api.snet.cn/pic/nuget.png" alt="Snet Logo"/>
+</p>
 
-<table>
-<tr>
-<td width="40%" valign="middle">
-<sub><strong>SNET / INDUSTRIAL IOT</strong></sub>
-<h2>让工业设备互联<br>让工业数据流动</h2>
-<p>连接 PLC、配置点位采集，把现场数据送到 MQTT、OPC UA 或 Web API。</p>
-<p><a href="https://github.com/shunnet/Daq/releases/latest"><img alt="下载 Snet Daq" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Snet%20Daq-1A58CA?style=for-the-badge"></a></p>
-<p><a href="https://github.com/shunnet/Daq">查看源码</a>　·　<a href="https://www.bilibili.com/video/BV1gskrzxE85/">观看实操</a></p>
-</td>
-<td width="60%" valign="middle" align="center">
-<a href="https://github.com/shunnet/Daq"><img src="https://raw.githubusercontent.com/shunnet/Daq/main/images/ccs.png" width="640" alt="Snet Daq 采集控制台：设备状态、实时曲线和日志"></a><br>
-<sub>Snet Daq / 采集控制台</sub>
-</td>
-</tr>
-</table>
+<p align="center">
+  🥰 <strong><a href="https://www.snet.cn/">Snet</a> · 致力于工业物联网，让工业设备互联，让工业数据流动</strong><br/>
+</p>
 
-**设备接入** S7 · Modbus　→　**点位采集** 配置 · 组包　→　**数据输出** MQTT · OPC UA · Web API
+<p align="center">
+  <a href="https://www.snet.cn/"><img alt="Snet" src="https://img.shields.io/static/v1?label=&message=Snet&color=58A6FF&labelColor=1F6FEB&logo=dotnet&logoColor=white"></a>
+  <a href="https://docs.snet.cn/"><img alt="Docs" src="https://img.shields.io/static/v1?label=&message=Docs&color=6E7681&labelColor=484F58&logo=readthedocs&logoColor=white"></a>
+  <a href="https://blog.snet.cn/"><img alt="Blog" src="https://img.shields.io/static/v1?label=&message=Blog&color=FF7043&labelColor=E64A19&logo=blogger&logoColor=white"></a>
+  <a href="https://t.me/SnetTEG"><img alt="SnetTEG" src="https://img.shields.io/static/v1?label=&message=SnetTEG&color=4BB4E6&labelColor=168AC1&logo=telegram&logoColor=white"></a>
+  <a href="https://x.com/XShunnet"><img alt="XShunnet" src="https://img.shields.io/static/v1?label=&message=XShunnet&color=444444&labelColor=111111&logo=x&logoColor=white"></a>
+</p>
 
-## 更多开源产品
+<p align="center">
+  <a href="https://www.snet.cn/"><img alt="工业通信" src="https://img.shields.io/static/v1?label=&message=%E5%B7%A5%E4%B8%9A%E9%80%9A%E4%BF%A1&logo=icloud&logoColor=white&labelColor=005A9E&color=168BD2"></a>
+  <a href="https://www.snet.cn/protocols"><img alt="数据采集" src="https://img.shields.io/static/v1?label=&message=%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86&logo=databricks&logoColor=white&labelColor=D95700&color=FF7A18"></a>
+  <a href="https://www.snet.cn/middleware"><img alt="消息通信" src="https://img.shields.io/static/v1?label=&message=%E6%B6%88%E6%81%AF%E9%80%9A%E4%BF%A1&logo=apachekafka&logoColor=white&labelColor=484F58&color=6E7681"></a>
+  <a href="https://www.nuget.org/profiles/Shun"><img alt="插件生态" src="https://img.shields.io/static/v1?label=&message=%E6%8F%92%E4%BB%B6%E7%94%9F%E6%80%81&logo=nuget&logoColor=white&labelColor=5B3CC4&color=8064E8"></a>
+  <a href="https://github.com/shunnet/SKILLS"><img alt="AI Agent" src="https://img.shields.io/static/v1?label=&message=AI%20Agent&logo=googlegemini&logoColor=white&labelColor=087F68&color=10A37F"></a>
+  <img alt="C#" src="https://img.shields.io/static/v1?label=&message=C%23&logo=sharp&logoColor=white&labelColor=3B1F8F&color=6546C7">
+  <img alt="Python" src="https://img.shields.io/static/v1?label=&message=Python&logo=python&logoColor=white&labelColor=285A8E&color=3977A9">
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub>通信调试</sub>
-<h3><a href="https://github.com/shunnet/Debug">Snet Debug</a></h3>
-<p>验证连接、读写和消息收发。</p>
-<a href="https://github.com/shunnet/Debug"><img src="https://raw.githubusercontent.com/shunnet/Debug/main/images/3.png" width="430" alt="Snet Debug 工业协议调试界面"></a>
-<p><a href="https://github.com/shunnet/Debug/releases/latest">下载最新版</a>　·　<a href="https://www.bilibili.com/video/BV19wkHzzE2D/">观看实操</a></p>
-</td>
-<td width="50%" valign="top">
-<sub>工业视觉</sub>
-<h3><a href="https://github.com/shunnet/VisualIdentity">VisualIdentity</a></h3>
-<p>从辅助标注和模型训练到缺陷检测。</p>
-<a href="https://github.com/shunnet/VisualIdentity"><img src="https://raw.githubusercontent.com/shunnet/VisualIdentity/main/images/3.png" width="430" alt="VisualIdentity 工业视觉标注界面"></a>
-<p><a href="https://github.com/shunnet/VisualIdentity/releases/latest">下载最新版</a></p>
-</td>
-</tr>
-</table>
-
-**开发工具**　[WpfMUI](https://github.com/shunnet/WpfMUI)　·　[SKILLS](https://github.com/shunnet/SKILLS)  
-**更多**　[技术博客](https://blog.snet.cn/)　·　[项目作者 Shun](https://github.com/shunnet)
+<p align="center">
+  <a href="https://github.com/shunnet/Daq">Daq</a> ·
+  <a href="https://github.com/shunnet/Debug">Debug</a> ·
+  <a href="https://github.com/shunnet/VisualIdentity">VisualIdentity</a> ·
+  <a href="https://github.com/shunnet/WpfMUI">WpfMUI</a> ·
+  <a href="https://github.com/shunnet/SKILLS">SKILLS</a>
+</p>
