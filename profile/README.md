@@ -1,13 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&height=50&pause=500&width=275&lines=Hey%F0%9F%91%8B%2C+I'm+Snet" alt="Hey 👋, I'm Shun" />
-</p>
-
-<p align="center">
-  <img width="120" height="120" src="https://api.snet.cn/pic/nuget.png" alt="Snet Logo"/>
-</p>
-
-<p align="center">
-  🥰 <strong><a href="https://www.snet.cn/">Snet</a> · 致力于工业物联网，让工业设备互联，让工业数据流动</strong><br/>
+  <img src="https://raw.githubusercontent.com/snet-iiot/.github/main/profile/assets/snet-banner.svg" width="960" alt="Snet · Industrial IoT" />
 </p>
 
 <p align="center">
@@ -34,4 +26,10 @@
   <a href="https://github.com/shunnet/VisualIdentity">VisualIdentity</a> ·
   <a href="https://github.com/shunnet/WpfMUI">WpfMUI</a> ·
   <a href="https://github.com/shunnet/SKILLS">SKILLS</a>
+</p>
+
+<p align="center">
+  🥰 <strong><a href="https://www.snet.cn/">Snet</a> · 致力于工业物联网，让工业设备互联，让工业数据流动</strong><br/>
+  从设备接入、协议调试和点位采集，到消息转发与上层应用，Snet 帮助开发者把工业数据链路跑通。<br/>
+  同时提供工业视觉、插件开发和 .NET 桌面工具，让现场调试和应用开发都更省力。
 </p>
