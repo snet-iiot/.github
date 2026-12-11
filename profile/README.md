@@ -4,6 +4,14 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/shunnet/Daq">Daq</a> ·
+  <a href="https://github.com/shunnet/Debug">Debug</a> ·
+  <a href="https://github.com/shunnet/VisualIdentity">VisualIdentity</a> ·
+  <a href="https://github.com/shunnet/WpfMUI">WpfMUI</a> ·
+  <a href="https://github.com/shunnet/SKILLS">SKILLS</a>
+</p>
+
+<p align="center">
   <a href="https://www.snet.cn/"><img alt="Snet" src="https://img.shields.io/static/v1?label=&message=Snet&color=58A6FF&labelColor=1F6FEB&logo=dotnet&logoColor=white"></a>
   <a href="https://docs.snet.cn/"><img alt="Docs" src="https://img.shields.io/static/v1?label=&message=Docs&color=6E7681&labelColor=484F58&logo=readthedocs&logoColor=white"></a>
   <a href="https://blog.snet.cn/"><img alt="Blog" src="https://img.shields.io/static/v1?label=&message=Blog&color=FF7043&labelColor=E64A19&logo=blogger&logoColor=white"></a>
@@ -19,14 +27,6 @@
   <a href="https://github.com/shunnet/SKILLS"><img alt="AI Agent" src="https://img.shields.io/static/v1?label=&message=AI%20Agent&logo=googlegemini&logoColor=white&labelColor=087F68&color=10A37F"></a>
   <img alt="C#" src="https://img.shields.io/static/v1?label=&message=C%23&logo=sharp&logoColor=white&labelColor=3B1F8F&color=6546C7">
   <img alt="Python" src="https://img.shields.io/static/v1?label=&message=Python&logo=python&logoColor=white&labelColor=285A8E&color=3977A9">
-</p>
-
-<p align="center">
-  <a href="https://github.com/shunnet/Daq">Daq</a> ·
-  <a href="https://github.com/shunnet/Debug">Debug</a> ·
-  <a href="https://github.com/shunnet/VisualIdentity">VisualIdentity</a> ·
-  <a href="https://github.com/shunnet/WpfMUI">WpfMUI</a> ·
-  <a href="https://github.com/shunnet/SKILLS">SKILLS</a>
 </p>
 
 <p align="center">
