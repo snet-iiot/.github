@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/snet-iiot/.github/main/profile/assets/snet-banner-vermilion.svg" width="960" alt="Snet · Industrial IoT" />
+  <img src="https://raw.githubusercontent.com/snet-iiot/.github/main/profile/assets/snet-banner-data-flow.svg" width="960" alt="Snet · Industrial IoT" />
 </p>
 
 <p align="center">
