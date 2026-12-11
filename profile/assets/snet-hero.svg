@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="title">
+<title id="title">Snet · Industrial IoT</title>
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#0A1527"/><stop offset="1" stop-color="#12364A"/></linearGradient><radialGradient id="halo"><stop stop-color="#256078" stop-opacity=".65"/><stop offset="1" stop-color="#12364A" stop-opacity="0"/></radialGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8ABFD5" stroke-opacity=".10"/></pattern><g id="wires"><path d="M28 78H144l34 34h112l28 28h45 M47 206h112l38-38h79l24 24h70 M90 44h110l22 22h73l30 30h62 M32 248h201l24-24h100" fill="none" stroke="#4ED3DB" stroke-opacity=".44" stroke-width="2"/><g fill="#8EF2DF"><circle cx="144" cy="78" r="3"/><circle cx="178" cy="112" r="4"/><circle cx="197" cy="168" r="4"/><circle cx="257" cy="224" r="3"/><circle cx="295" cy="66" r="3"/><circle cx="363" cy="140" r="3"/></g></g></defs>
+<rect x="1" y="1" width="1198" height="286" rx="22" fill="url(#bg)" stroke="#30516A" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="284" rx="21" fill="url(#grid)"/>
+<rect x="2" y="2" width="1196" height="284" rx="21" fill="url(#halo)"/>
+<use href="#wires"/><use href="#wires" transform="translate(1200 0) scale(-1 1)"/>
+<path d="M566 51h68" stroke="#75F0DB" stroke-width="3" stroke-linecap="round"/>
+<text x="600" y="160" text-anchor="middle" fill="#F4FAFF" font-family="Segoe UI,Arial,sans-serif" font-size="100" font-weight="700">Snet</text>
+<text x="600" y="215" text-anchor="middle" fill="#9AF0DC" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="6">INDUSTRIAL IoT</text>
+<path d="M454 251h292" stroke="#75F0DB" stroke-opacity=".34"/>
+</svg>
