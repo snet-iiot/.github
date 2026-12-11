@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/snet-iiot/.github/main/profile/assets/snet-banner-copper-graphite.svg" width="960" alt="Snet · Industrial IoT" />
+  <a href="https://raw.githubusercontent.com/snet-iiot/.github/main/profile/assets/snet-banner-github-light.svg#gh-light-mode-only"><img src="https://raw.githubusercontent.com/snet-iiot/.github/main/profile/assets/snet-banner-github-light.svg#gh-light-mode-only" width="960" alt="Snet · Industrial IoT" /></a>
+  <a href="https://raw.githubusercontent.com/snet-iiot/.github/main/profile/assets/snet-banner-github-dark.svg#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/snet-iiot/.github/main/profile/assets/snet-banner-github-dark.svg#gh-dark-mode-only" width="960" alt="Snet · Industrial IoT" /></a>
 </p>
 
 <p align="center">
