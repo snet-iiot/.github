@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&height=50&pause=500&width=275&lines=Hey%F0%9F%91%8B%2C+I'm+Shun" alt="Hey 👋, I'm Shun" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&height=50&pause=500&width=275&lines=Hey%F0%9F%91%8B%2C+I'm+Snet" alt="Hey 👋, I'm Shun" />
 </p>
 
 <p align="center">
