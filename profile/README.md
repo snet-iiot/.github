@@ -12,10 +12,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.snet.cn/"><img alt="工业通信" src="https://img.shields.io/static/v1?label=&message=%E5%B7%A5%E4%B8%9A%E9%80%9A%E4%BF%A1&logo=icloud&logoColor=white&labelColor=005A9E&color=168BD2"></a>
-  <a href="https://www.snet.cn/protocols"><img alt="数据采集" src="https://img.shields.io/static/v1?label=&message=%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86&logo=databricks&logoColor=white&labelColor=D95700&color=FF7A18"></a>
-  <a href="https://www.snet.cn/middleware"><img alt="消息通信" src="https://img.shields.io/static/v1?label=&message=%E6%B6%88%E6%81%AF%E9%80%9A%E4%BF%A1&logo=apachekafka&logoColor=white&labelColor=484F58&color=6E7681"></a>
-  <a href="https://www.nuget.org/profiles/Shun"><img alt="插件生态" src="https://img.shields.io/static/v1?label=&message=%E6%8F%92%E4%BB%B6%E7%94%9F%E6%80%81&logo=nuget&logoColor=white&labelColor=5B3CC4&color=8064E8"></a>
+  <a href="https://www.snet.cn/"><img alt="Industrial Communication" src="https://img.shields.io/static/v1?label=&message=Industrial%20Communication&logo=icloud&logoColor=white&labelColor=005A9E&color=168BD2"></a>
+  <a href="https://www.snet.cn/protocols"><img alt="Data Acquisition" src="https://img.shields.io/static/v1?label=&message=Data%20Acquisition&logo=databricks&logoColor=white&labelColor=D95700&color=FF7A18"></a>
+  <a href="https://www.snet.cn/middleware"><img alt="Messaging" src="https://img.shields.io/static/v1?label=&message=Messaging&logo=apachekafka&logoColor=white&labelColor=484F58&color=6E7681"></a>
+  <a href="https://www.nuget.org/profiles/Shun"><img alt="Plugin Ecosystem" src="https://img.shields.io/static/v1?label=&message=Plugin%20Ecosystem&logo=nuget&logoColor=white&labelColor=5B3CC4&color=8064E8"></a>
   <a href="https://github.com/shunnet/SKILLS"><img alt="AI Agent" src="https://img.shields.io/static/v1?label=&message=AI%20Agent&logo=googlegemini&logoColor=white&labelColor=087F68&color=10A37F"></a>
   <img alt="C#" src="https://img.shields.io/static/v1?label=&message=C%23&logo=sharp&logoColor=white&labelColor=3B1F8F&color=6546C7">
   <img alt="Python" src="https://img.shields.io/static/v1?label=&message=Python&logo=python&logoColor=white&labelColor=285A8E&color=3977A9">
@@ -30,7 +30,7 @@
 </p>
 
 <p align="center">
-  🥰 <strong><a href="https://www.snet.cn/">Snet</a> · 致力于工业物联网，让工业设备互联，让工业数据流动</strong><br/>
-  从设备接入、协议调试和点位采集，到消息转发与上层应用，Snet 帮助开发者把工业数据链路跑通。<br/>
-  同时提供工业视觉、插件开发和 .NET 桌面工具，让现场调试和应用开发都更省力。
+  🥰 <strong><a href="https://www.snet.cn/">Snet</a> · Advancing Industrial IoT by connecting devices and making industrial data flow.</strong><br/>
+  Snet helps developers connect equipment, diagnose protocols, collect data, and forward it to applications.<br/>
+  Its open-source ecosystem also offers industrial vision, plugin development, and .NET desktop tools.
 </p>
